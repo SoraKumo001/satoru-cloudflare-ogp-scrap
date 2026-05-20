@@ -1,0 +1,35 @@
+{
+  "name": "satoru-cloudflare-ogp-scrap",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy-test": "wrangler deploy --dry-run",
+    "build": "tsc",
+    "lint": "eslint src"
+  },
+  "dependencies": {
+    "@unocss/preset-wind4": "66.6.8",
+    "preact": "10.29.2",
+    "preact-render-to-string": "6.7.0",
+    "satoru-render": "1.0.12"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260520.1",
+    "@eslint/js": "10.0.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "10.4.0",
+    "eslint-plugin-tailwindcss": "3.18.3",
+    "tailwindcss": "4.3.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "8.59.4",
+    "wrangler": "^4.93.0"
+  },
+  "main": "index.js",
+  "repository": "https://github.com/SoraKumo001/satoru-cloudflare-ogp-scrap",
+  "author": "SoraKumo <info@croud.jp>",
+  "license": "MIT"
+}
